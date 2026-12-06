@@ -65,3 +65,11 @@ Academic prototype for student and teacher assessment interfaces.
 [GitHub](https://github.com/Neelesh-Babu)
 
 Email: neeleshb.2415@gmail.com
+
+<!-- aitokeniartverse-phase-relationship -->
+## AiTokeniartverse — two related academic projects (2024)
+
+- [Phase 1: AI artwork and NFT creation](https://github.com/Neelesh-Babu/ai-nft-generator) — React and Solidity prototype.
+- [Phase 2: Blockchain File Storage](https://github.com/Neelesh-Babu/blockchain-file-storage) — Python blockchain core and proof-of-work experiment, with historical document-tokenization demonstration.
+
+The repositories document separate phases; see each for source coverage and limitations.
